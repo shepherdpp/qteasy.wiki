@@ -6,13 +6,14 @@
 
 - **Bug**：用 [bug 报告模板](https://github.com/shepherdpp/qteasy/issues/new?assignees=&labels=&projects=&template=bug-report---bug报告.md&title=) 开 Issue。请写清期望结果、实际结果、环境与复现步骤。
 - **正式功能需求**：用 [功能需求模板](https://github.com/shepherdpp/qteasy/issues/new?assignees=&labels=&projects=&template=feature-request--功能需求.md&title=) 开 Issue。
-- **先聊清楚**：去 [Discussions](https://github.com/shepherdpp/qteasy/discussions)。Wiki 的 [想法索引](Ideas-Index) 只做看板，请不要在 Wiki 页底下对线。
+- **先聊清楚 / 问用法**：去 Discussions 的 [Q&A](https://github.com/shepherdpp/qteasy/discussions/categories/q-a)。Wiki 的 [想法索引](Ideas-Index) 只做看板，请不要在 Wiki 页底下对线。
+- **功能畅想**：去 [Ideas](https://github.com/shepherdpp/qteasy/discussions/categories/ideas)；谈清楚后再开功能需求 Issue。
 
 ## 分享配方
 
-在 [Discussions](https://github.com/shepherdpp/qteasy/discussions) 发帖，**标题请加上 `[Recipe]`**，并写清：场景、前置、可复制代码、适用版本。维护者润色后会收入 [Cookbook](Cookbook-Home)。
+请发到 Discussions 的 [Recipes](https://github.com/shepherdpp/qteasy/discussions/categories/recipes) 分类，并写清：场景、前置、可复制代码、适用版本。维护者润色后会收入 [Cookbook](Cookbook-Home)。分类本身已经标明这是配方，不必再在标题里加 `[Recipe]`。
 
-仓库尚未单独建立 Recipes 分类时，请仍发到讨论区首页，用标题前缀区分即可。
+晒成果、策略展示请用 [Show and Tell](https://github.com/shepherdpp/qteasy/discussions/categories/show-and-tell)；官方通知在 [Announcements](https://github.com/shepherdpp/qteasy/discussions/categories/announcements)；投票在 [Polls](https://github.com/shepherdpp/qteasy/discussions/categories/polls)。
 
 ## 改代码或官方文档
 

@@ -10,7 +10,7 @@ pip install qteasy
 
 需要 Python `>= 3.9, < 3.13`。安装与初始配置见 [教程 1](https://qteasy.readthedocs.io/zh-cn/latest/tutorials/1-get-started.html)。
 
-请勿在 Wiki 页面底下对线讨论；问答请去 [Discussions](https://github.com/shepherdpp/qteasy/discussions)。
+请勿在 Wiki 页面底下对线讨论；问答请去 [Q&A](https://github.com/shepherdpp/qteasy/discussions/categories/q-a)。
 
 ## 三条最短路径
 
@@ -56,7 +56,7 @@ pip install qteasy
 ## 其他入口
 
 - 文档：[简体中文](https://qteasy.readthedocs.io/zh-cn/latest/) · [English](https://qteasy.readthedocs.io/en/latest/) · [其他语言](https://qteasy.readthedocs.io/zh-cn/latest/)
-- [讨论区](https://github.com/shepherdpp/qteasy/discussions)
+- 讨论区：[Q&A](https://github.com/shepherdpp/qteasy/discussions/categories/q-a) · [Recipes](https://github.com/shepherdpp/qteasy/discussions/categories/recipes) · [Ideas](https://github.com/shepherdpp/qteasy/discussions/categories/ideas) · [全部](https://github.com/shepherdpp/qteasy/discussions)
 - [报告 bug](https://github.com/shepherdpp/qteasy/issues/new?assignees=&labels=&projects=&template=bug-report---bug报告.md&title=)
 - [功能需求](https://github.com/shepherdpp/qteasy/issues/new?assignees=&labels=&projects=&template=feature-request--功能需求.md&title=)
 - AI 编排外壳（独立项目）：[qteasy-ai](https://github.com/shepherdpp/qteasy-ai)

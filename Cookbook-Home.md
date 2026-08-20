@@ -5,15 +5,15 @@ Cookbook 收集**一个周末能跑通**的短配方。系统教程仍在 [文�
 ## 官方与社区
 
 - `[Official]`：维护者根据现有教程 / `examples/` 整理，参数与当前 API 一致。
-- `[Community]`：来自 Discussions 的用户配方，经润色后收入。过时会在页顶标明，不静默删除。
+- `[Community]`：来自 [Recipes](https://github.com/shepherdpp/qteasy/discussions/categories/recipes) 的用户配方，经润色后收入。过时会在页顶标明，不静默删除。
 
 ## 如何投稿
 
-1. 在 [Discussions](https://github.com/shepherdpp/qteasy/discussions) 发帖，标题加上 `[Recipe]`。
+1. 在 Discussions 的 [Recipes](https://github.com/shepherdpp/qteasy/discussions/categories/recipes) 分类发帖（不必再加标题前缀 `[Recipe]`）。
 2. 按下面的模板写：场景、你将得到、前置、步骤、注意。
 3. 维护者核对后写入 `Cookbook-...` 页面，并在本页索引里挂上链接。
 
-请勿在配方里粘贴 Token 或密码。不要把教程 2.5 那种长文贴进 Wiki。
+请勿在配方里粘贴 Token 或密码。不要把教程 2.5 那种长文贴进 Wiki。晒完整策略成果请用 [Show and Tell](https://github.com/shepherdpp/qteasy/discussions/categories/show-and-tell)。
 
 ## 配方模板
 
