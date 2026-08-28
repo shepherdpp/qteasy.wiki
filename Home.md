@@ -12,11 +12,11 @@ pip install qteasy
 
 请勿在 Wiki 页面底下对线讨论；问答请去 [Q&A](https://github.com/shepherdpp/qteasy/discussions/categories/q-a)。
 
-## 三条最短路径
+## 用`qteasy`能做什么？
 
-### 玩数据
+### 玩数据（下载、本地化管理、分析金融数据）
 
-先下载最小数据集，再用 `HistoryPanel` 切片、出图、做简单因子。不必先写策略。
+下载金融数据、清洗并保存到本地、切片、出图、做因子分析、数据统计。
 
 - 教程：[2.0 获取数据](https://qteasy.readthedocs.io/zh-cn/latest/tutorials/2.0-get-data.html) → [2.4 面板基础](https://qteasy.readthedocs.io/zh-cn/latest/tutorials/2.4-historypanel-basics.html) → [2.5 玩数据](https://qteasy.readthedocs.io/zh-cn/latest/tutorials/2.5-historypanel-data-analysis.html)
 - 配方：[玩数据最小闭环](Cookbook-data-playground)
